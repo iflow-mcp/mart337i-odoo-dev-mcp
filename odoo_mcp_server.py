@@ -766,3 +766,7 @@ Provide specific suggestions for improvement.
 
 if __name__ == "__main__":
     mcp.run()
+
+def main():
+    """Entry point for uvx package installation"""
+    mcp.run()
